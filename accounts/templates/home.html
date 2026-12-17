@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<style>
+    body {
+        background-image: url("{% static 'uploads/image.jpg' %}");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    }
+
+    .overlay {
+        background-color: rgba(0, 0, 0, 0.7);  /* Darker semi-transparent overlay */
+        color: white;
+        padding: 50px;
+        text-align: center;
+        border-radius: 10px;
+    }
+
+    h1, .lead {
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);  /* Add shadow to text */
+    }
+
+    .btn-primary {
+        background-color: #007bff;
+        border-color: #007bff;
+    }
+</style>
+
+<div class="d-flex justify-content-center align-items-center vh-100">
+    <div class="overlay">
+
+         <!-- Display user details -->
+       
+         {% if account.is_authenticated %}
+         <div class="alert alert-info">Welcome, <b>{{ account.username }}</b></div>
+         {% else %}
+         <div class="alert alert-danger">Please <a href="{% url 'signin' %}"><b>Log in</b></a> to access your account.</div>
+         {% endif %}
+
+        <h1 class="display-4">Welcome to CleanSmrs</h1>
+        <p class="lead">Start your journey by registering.</p>
+        {% if account.is_authenticated %}
+        <a class="btn btn-danger btn-lg" href="{% url 'welcome' %}"><i class="fa fa-user-circle"></i> Go to Dashboard</a>
+        {% else %}
+        <a class="btn btn-primary btn-lg" href="{% url 'register' %}">Register Now</a>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
+
+

@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title id="head-title">report.html</title>
+      <link href="assets/style.css" rel="stylesheet" type="text/css"/>
+  </head>
+  <body>
+    <h1 id="title">report.html</h1>
+    <p>Report generated on 17-May-2025 at 20:14:34 by <a href="https://pypi.python.org/pypi/pytest-html">pytest-html</a>
+        v4.1.1</p>
+    <div id="environment-header">
+      <h2>Environment</h2>
+    </div>
+    <table id="environment"></table>
+    <!-- TEMPLATES -->
+      <template id="template_environment_row">
+      <tr>
+        <td></td>
+        <td></td>
+      </tr>
+    </template>
+    <template id="template_results-table__body--empty">
+      <tbody class="results-table-row">
+        <tr id="not-found-message">
+          <td colspan="4">No results found. Check the filters.</th>
+        </tr>
+    </template>
+    <template id="template_results-table__tbody">
+      <tbody class="results-table-row">
+        <tr class="collapsible">
+        </tr>
+        <tr class="extras-row">
+          <td class="extra" colspan="4">
+            <div class="extraHTML"></div>
+            <div class="media">
+              <div class="media-container">
+                  <div class="media-container__nav--left"><</div>
+                  <div class="media-container__viewport">
+                    <img src="" />
+                    <video controls>
+                      <source src="" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="media-container__nav--right">></div>
+                </div>
+                <div class="media__name"></div>
+                <div class="media__counter"></div>
+            </div>
+            <div class="logwrapper">
+              <div class="logexpander"></div>
+              <div class="log"></div>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </template>
+    <!-- END TEMPLATES -->
+    <div class="summary">
+      <div class="summary__data">
+        <h2>Summary</h2>
+        <div class="additional-summary prefix">
+        </div>
+        <p class="run-count">27 tests took 00:00:28.</p>
+        <p class="filter">(Un)check the boxes to filter the results.</p>
+        <div class="summary__reload">
+          <div class="summary__reload__button hidden" onclick="location.reload()">
+            <div>There are still tests running. <br />Reload this page to get the latest results!</div>
+          </div>
+        </div>
+        <div class="summary__spacer"></div>
+        <div class="controls">
+          <div class="filters">
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="failed" />
+            <span class="failed">10 Failed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="passed" />
+            <span class="passed">17 Passed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="skipped" disabled/>
+            <span class="skipped">0 Skipped,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xfailed" disabled/>
+            <span class="xfailed">0 Expected failures,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xpassed" disabled/>
+            <span class="xpassed">0 Unexpected passes,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="error" disabled/>
+            <span class="error">0 Errors,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="rerun" disabled/>
+            <span class="rerun">0 Reruns</span>
+          </div>
+          <div class="collapse">
+            <button id="show_all_details">Show all details</button>&nbsp;/&nbsp;<button id="hide_all_details">Hide all details</button>
+          </div>
+        </div>
+      </div>
+      <div class="additional-summary summary">
+      </div>
+      <div class="additional-summary postfix">
+      </div>
+    </div>
+    <table id="results-table">
+      <thead id="results-table-head">
+        <tr>
+          <th class="sortable" data-column-type="result">Result</th>
+          <th class="sortable" data-column-type="testId">Test</th>
+          <th class="sortable" data-column-type="duration">Duration</th>
+          <th>Links</th>
+        </tr>
+      </thead>
+    </table>
+  </body>
+  <footer>
+    <div id="data-container" data-jsonblob="{&#34;environment&#34;: {&#34;Python&#34;: &#34;3.12.6&#34;, &#34;Platform&#34;: &#34;macOS-15.3.1-x86_64-i386-64bit&#34;, &#34;Packages&#34;: {&#34;pytest&#34;: &#34;8.3.5&#34;, &#34;pluggy&#34;: &#34;1.5.0&#34;}, &#34;Plugins&#34;: {&#34;html&#34;: &#34;4.1.1&#34;, &#34;metadata&#34;: &#34;3.1.1&#34;, &#34;django&#34;: &#34;4.11.1&#34;}}, &#34;tests&#34;: {&#34;test/test_automated.py::TestRegistration::test_register_view&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestRegistration::test_register_view&#34;, &#34;duration&#34;: &#34;00:00:02&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestRegistration::test_register_view&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:02&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;---------------------------- Captured stderr setup -----------------------------\nCreating test database for alias &amp;#x27;default&amp;#x27;...\n&#34;}], &#34;test/test_automated.py::TestRegistration::test_successful_registration&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestRegistration::test_successful_registration&#34;, &#34;duration&#34;: &#34;680 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestRegistration::test_successful_registration&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;680 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestRegistration::test_invalid_registration[username--Username, email, and password are required.]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestRegistration::test_invalid_registration[username--Username, email, and password are required.]&#34;, &#34;duration&#34;: &#34;5 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestRegistration::test_invalid_registration[username--Username, email, and password are required.]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;5 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestRegistration::test_invalid_registration[email-invalid-Enter a valid email address.]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestRegistration::test_invalid_registration[email-invalid-Enter a valid email address.]&#34;, &#34;duration&#34;: &#34;672 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestRegistration::test_invalid_registration[email-invalid-Enter a valid email address.]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;672 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;self = &amp;lt;test.test_automated.TestRegistration object at 0x109c58ad0&amp;gt;\nclient = &amp;lt;django.test.client.Client object at 0x10bb35430&amp;gt;\nvalid_user_data = {&amp;#x27;email&amp;#x27;: &amp;#x27;test@example.com&amp;#x27;, &amp;#x27;password&amp;#x27;: &amp;#x27;testpassword123&amp;#x27;, &amp;#x27;username&amp;#x27;: &amp;#x27;testuser&amp;#x27;}\nfield = &amp;#x27;email&amp;#x27;, value = &amp;#x27;invalid&amp;#x27;\nexpected_error = &amp;#x27;Enter a valid email address.&amp;#x27;\n\n    @pytest.mark.parametrize(&amp;quot;field,value,expected_error&amp;quot;, [\n        (&amp;#x27;username&amp;#x27;, &amp;#x27;&amp;#x27;, &amp;quot;Username, email, and password are required.&amp;quot;),\n        (&amp;#x27;email&amp;#x27;, &amp;#x27;invalid&amp;#x27;, &amp;quot;Enter a valid email address.&amp;quot;),\n        (&amp;#x27;password&amp;#x27;, &amp;#x27;weak&amp;#x27;, &amp;quot;Password is too weak.&amp;quot;)\n    ])\n    def test_invalid_registration(self, client, valid_user_data, field, value, expected_error):\n        &amp;quot;&amp;quot;&amp;quot;Test registration with invalid data&amp;quot;&amp;quot;&amp;quot;\n        test_data = valid_user_data.copy()\n        test_data[field] = value\n        response = client.post(reverse(&amp;#x27;register&amp;#x27;), data=test_data, follow=True)\n        assert response.status_code == 200\n&amp;gt;       assert expected_error in str(response.content)\nE       assert &amp;#x27;Enter a valid email address.&amp;#x27; in &amp;#x27;b\\&amp;#x27;&amp;lt;!--Register.html--&amp;gt;\\\\n&amp;lt;!DOCTYPE html&amp;gt;\\\\n&amp;lt;html lang=&amp;quot;en&amp;quot;&amp;gt;\\\\n&amp;lt;head&amp;gt;\\\\n    &amp;lt;meta charset=&amp;quot;UTF-8&amp;quot;&amp;gt;\\\\n    &amp;lt;meta name=&amp;quot;viewport&amp;quot; content=&amp;quot;width=device-width, initial-scale=1.0&amp;quot;&amp;gt;\\\\n    &amp;lt;title&amp;gt;Register&amp;lt;/title&amp;gt;\\\\n    &amp;lt;link href=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css&amp;quot; rel=&amp;quot;stylesheet&amp;quot;&amp;gt;\\\\n    &amp;lt;link rel=&amp;quot;stylesheet&amp;quot; href=&amp;quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css&amp;quot; integrity=&amp;quot;sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==&amp;quot; crossorigin=&amp;quot;anonymous&amp;quot; referrerpolicy=&amp;quot;no-referrer&amp;quot; /&amp;gt;\\\\n&amp;lt;/head&amp;gt;\\\\n&amp;lt;style&amp;gt;\\\\n    .nav-link.btn{\\\\n        color: #fff;\\\\n        background: purple;\\\\n        padding: 4px 20px;\\\\n        margin-right: 15px;\\\\n    }\\\\n\\\\n    .nav-item:not(.btn, :last-child) {\\\\n   border-right: 1px solid #fff;\\\\n    }\\\\n&amp;lt;/style&amp;gt;\\\\n&amp;lt;body&amp;gt;\\\\n    &amp;lt;nav class=&amp;quot;navbar navbar-expand-lg navbar-dark bg-dark&amp;quot;&amp;gt;\\\\n        &amp;lt;div class=&amp;quot;container-fluid&amp;quot;&amp;gt;\\\\n            &amp;lt;a class=&amp;quot;navbar-brand&amp;quot; href=&amp;quot;/&amp;quot;&amp;gt;CleanSmrs&amp;lt;/a&amp;gt;\\\\n            &amp;lt;button class=&amp;quot;navbar-toggler&amp;quot; type=&amp;quot;button&amp;quot; data-bs-toggle=&amp;quot;collapse&amp;quot; data-bs-target=&amp;quot;#navbarNav&amp;quot; aria-controls=&amp;quot;navbarNav&amp;quot; aria-expanded=&amp;quot;false&amp;quot; aria-label=&amp;quot;To...\\n            Registration successful!\\\\n        &amp;lt;/div&amp;gt;\\\\n    \\\\n\\\\n\\\\n&amp;lt;form class=&amp;quot;needs-validation&amp;quot; action=&amp;quot;/register/&amp;quot; method=&amp;quot;post&amp;quot; novalidate&amp;gt;\\\\n    &amp;lt;input type=&amp;quot;hidden&amp;quot; name=&amp;quot;csrfmiddlewaretoken&amp;quot; value=&amp;quot;RGhaJggPoVtBidyBzZtskvxZBDWSZIVkbsMO1sgDv1U4rAvtgzfoFfA5g6qQCljY&amp;quot;&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;username&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Username:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;text&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;username&amp;quot; name=&amp;quot;username&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;email&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Email:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;email&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;email&amp;quot; name=&amp;quot;email&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;password&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Password:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;password&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;password&amp;quot; name=&amp;quot;password&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;button type=&amp;quot;submit&amp;quot; class=&amp;quot;btn btn-primary&amp;quot;&amp;gt;Register&amp;lt;/button&amp;gt;\\\\n&amp;lt;/form&amp;gt;\\\\n\\\\n&amp;lt;div class=&amp;quot;mt-3&amp;quot;&amp;gt;\\\\n    &amp;lt;p&amp;gt;Already have an account? &amp;lt;a href=&amp;quot;/signin/&amp;quot;&amp;gt;Sign in&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;\\\\n&amp;lt;/div&amp;gt;\\\\n\\\\n\\\\n    &amp;lt;/div&amp;gt;\\\\n\\\\n    &amp;lt;script src=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;\\\\n&amp;lt;/body&amp;gt;\\\\n&amp;lt;/html&amp;gt;\\\\n\\\\n\\&amp;#x27;&amp;#x27;\nE        +  where &amp;#x27;b\\&amp;#x27;&amp;lt;!--Register.html--&amp;gt;\\\\n&amp;lt;!DOCTYPE html&amp;gt;\\\\n&amp;lt;html lang=&amp;quot;en&amp;quot;&amp;gt;\\\\n&amp;lt;head&amp;gt;\\\\n    &amp;lt;meta charset=&amp;quot;UTF-8&amp;quot;&amp;gt;\\\\n    &amp;lt;meta name=&amp;quot;viewport&amp;quot; content=&amp;quot;width=device-width, initial-scale=1.0&amp;quot;&amp;gt;\\\\n    &amp;lt;title&amp;gt;Register&amp;lt;/title&amp;gt;\\\\n    &amp;lt;link href=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css&amp;quot; rel=&amp;quot;stylesheet&amp;quot;&amp;gt;\\\\n    &amp;lt;link rel=&amp;quot;stylesheet&amp;quot; href=&amp;quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css&amp;quot; integrity=&amp;quot;sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==&amp;quot; crossorigin=&amp;quot;anonymous&amp;quot; referrerpolicy=&amp;quot;no-referrer&amp;quot; /&amp;gt;\\\\n&amp;lt;/head&amp;gt;\\\\n&amp;lt;style&amp;gt;\\\\n    .nav-link.btn{\\\\n        color: #fff;\\\\n        background: purple;\\\\n        padding: 4px 20px;\\\\n        margin-right: 15px;\\\\n    }\\\\n\\\\n    .nav-item:not(.btn, :last-child) {\\\\n   border-right: 1px solid #fff;\\\\n    }\\\\n&amp;lt;/style&amp;gt;\\\\n&amp;lt;body&amp;gt;\\\\n    &amp;lt;nav class=&amp;quot;navbar navbar-expand-lg navbar-dark bg-dark&amp;quot;&amp;gt;\\\\n        &amp;lt;div class=&amp;quot;container-fluid&amp;quot;&amp;gt;\\\\n            &amp;lt;a class=&amp;quot;navbar-brand&amp;quot; href=&amp;quot;/&amp;quot;&amp;gt;CleanSmrs&amp;lt;/a&amp;gt;\\\\n            &amp;lt;button class=&amp;quot;navbar-toggler&amp;quot; type=&amp;quot;button&amp;quot; data-bs-toggle=&amp;quot;collapse&amp;quot; data-bs-target=&amp;quot;#navbarNav&amp;quot; aria-controls=&amp;quot;navbarNav&amp;quot; aria-expanded=&amp;quot;false&amp;quot; aria-label=&amp;quot;To...\\n            Registration successful!\\\\n        &amp;lt;/div&amp;gt;\\\\n    \\\\n\\\\n\\\\n&amp;lt;form class=&amp;quot;needs-validation&amp;quot; action=&amp;quot;/register/&amp;quot; method=&amp;quot;post&amp;quot; novalidate&amp;gt;\\\\n    &amp;lt;input type=&amp;quot;hidden&amp;quot; name=&amp;quot;csrfmiddlewaretoken&amp;quot; value=&amp;quot;RGhaJggPoVtBidyBzZtskvxZBDWSZIVkbsMO1sgDv1U4rAvtgzfoFfA5g6qQCljY&amp;quot;&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;username&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Username:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;text&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;username&amp;quot; name=&amp;quot;username&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;email&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Email:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;email&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;email&amp;quot; name=&amp;quot;email&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;password&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Password:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;password&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;password&amp;quot; name=&amp;quot;password&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;button type=&amp;quot;submit&amp;quot; class=&amp;quot;btn btn-primary&amp;quot;&amp;gt;Register&amp;lt;/button&amp;gt;\\\\n&amp;lt;/form&amp;gt;\\\\n\\\\n&amp;lt;div class=&amp;quot;mt-3&amp;quot;&amp;gt;\\\\n    &amp;lt;p&amp;gt;Already have an account? &amp;lt;a href=&amp;quot;/signin/&amp;quot;&amp;gt;Sign in&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;\\\\n&amp;lt;/div&amp;gt;\\\\n\\\\n\\\\n    &amp;lt;/div&amp;gt;\\\\n\\\\n    &amp;lt;script src=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;\\\\n&amp;lt;/body&amp;gt;\\\\n&amp;lt;/html&amp;gt;\\\\n\\\\n\\&amp;#x27;&amp;#x27; = str(b&amp;#x27;&amp;lt;!--Register.html--&amp;gt;\\n&amp;lt;!DOCTYPE html&amp;gt;\\n&amp;lt;html lang=&amp;quot;en&amp;quot;&amp;gt;\\n&amp;lt;head&amp;gt;\\n    &amp;lt;meta charset=&amp;quot;UTF-8&amp;quot;&amp;gt;\\n    &amp;lt;meta name=&amp;quot;viewport&amp;quot; content=&amp;quot;width=device-width, initial-scale=1.0&amp;quot;&amp;gt;\\n    &amp;lt;title&amp;gt;Register&amp;lt;/title&amp;gt;\\n    &amp;lt;link href=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css&amp;quot; rel=&amp;quot;stylesheet&amp;quot;&amp;gt;\\n    &amp;lt;link rel=&amp;quot;stylesheet&amp;quot; href=&amp;quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css&amp;quot; integrity=&amp;quot;sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==&amp;quot; crossorigin=&amp;quot;anonymous&amp;quot; referrerpolicy=&amp;quot;no-referrer&amp;quot; /&amp;gt;\\n&amp;lt;/head&amp;gt;\\n&amp;lt;style&amp;gt;\\n    .nav-link.btn{\\n        color: #fff;\\n        background: purple;\\n        padding: 4px 20px;\\n        margin-right: 15px;\\n    }\\n\\n    .nav-item:not(.btn, :last-child) {\\n   border-right: 1px solid #fff;\\n    }\\n&amp;lt;/style&amp;gt;\\n&amp;lt;body&amp;gt;\\n    &amp;lt;nav class=&amp;quot;navbar navbar-expand-lg navbar-dark bg-dark&amp;quot;&amp;gt;\\n        &amp;lt;div class=&amp;quot;container-fluid&amp;quot;&amp;gt;\\n            &amp;lt;a class=&amp;quot;navbar-brand&amp;quot; href=&amp;quot;/&amp;quot;&amp;gt;CleanSmrs&amp;lt;/a&amp;gt;\\n            &amp;lt;button class=&amp;quot;navbar-toggler&amp;quot; type=&amp;quot;button&amp;quot; data-bs-toggle=&amp;quot;collapse&amp;quot; data-bs-target=&amp;quot;#navbarNav&amp;quot; aria-controls=&amp;quot;navbarNav&amp;quot; aria-expanded=&amp;quot;false&amp;quot; aria-label=&amp;quot;Toggle navigation&amp;quot;&amp;gt;\\n         ...&amp;quot;alert alert-success&amp;quot; role=&amp;quot;alert&amp;quot;&amp;gt;\\n            Registration successful!\\n        &amp;lt;/div&amp;gt;\\n    \\n\\n\\n&amp;lt;form class=&amp;quot;needs-validation&amp;quot; action=&amp;quot;/register/&amp;quot; method=&amp;quot;post&amp;quot; novalidate&amp;gt;\\n    &amp;lt;input type=&amp;quot;hidden&amp;quot; name=&amp;quot;csrfmiddlewaretoken&amp;quot; value=&amp;quot;RGhaJggPoVtBidyBzZtskvxZBDWSZIVkbsMO1sgDv1U4rAvtgzfoFfA5g6qQCljY&amp;quot;&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;username&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Username:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;text&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;username&amp;quot; name=&amp;quot;username&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;email&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Email:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;email&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;email&amp;quot; name=&amp;quot;email&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;password&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Password:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;password&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;password&amp;quot; name=&amp;quot;password&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;button type=&amp;quot;submit&amp;quot; class=&amp;quot;btn btn-primary&amp;quot;&amp;gt;Register&amp;lt;/button&amp;gt;\\n&amp;lt;/form&amp;gt;\\n\\n&amp;lt;div class=&amp;quot;mt-3&amp;quot;&amp;gt;\\n    &amp;lt;p&amp;gt;Already have an account? &amp;lt;a href=&amp;quot;/signin/&amp;quot;&amp;gt;Sign in&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;\\n&amp;lt;/div&amp;gt;\\n\\n\\n    &amp;lt;/div&amp;gt;\\n\\n    &amp;lt;script src=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;\\n&amp;lt;/body&amp;gt;\\n&amp;lt;/html&amp;gt;\\n\\n&amp;#x27;)\nE        +    where b&amp;#x27;&amp;lt;!--Register.html--&amp;gt;\\n&amp;lt;!DOCTYPE html&amp;gt;\\n&amp;lt;html lang=&amp;quot;en&amp;quot;&amp;gt;\\n&amp;lt;head&amp;gt;\\n    &amp;lt;meta charset=&amp;quot;UTF-8&amp;quot;&amp;gt;\\n    &amp;lt;meta name=&amp;quot;viewport&amp;quot; content=&amp;quot;width=device-width, initial-scale=1.0&amp;quot;&amp;gt;\\n    &amp;lt;title&amp;gt;Register&amp;lt;/title&amp;gt;\\n    &amp;lt;link href=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css&amp;quot; rel=&amp;quot;stylesheet&amp;quot;&amp;gt;\\n    &amp;lt;link rel=&amp;quot;stylesheet&amp;quot; href=&amp;quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css&amp;quot; integrity=&amp;quot;sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==&amp;quot; crossorigin=&amp;quot;anonymous&amp;quot; referrerpolicy=&amp;quot;no-referrer&amp;quot; /&amp;gt;\\n&amp;lt;/head&amp;gt;\\n&amp;lt;style&amp;gt;\\n    .nav-link.btn{\\n        color: #fff;\\n        background: purple;\\n        padding: 4px 20px;\\n        margin-right: 15px;\\n    }\\n\\n    .nav-item:not(.btn, :last-child) {\\n   border-right: 1px solid #fff;\\n    }\\n&amp;lt;/style&amp;gt;\\n&amp;lt;body&amp;gt;\\n    &amp;lt;nav class=&amp;quot;navbar navbar-expand-lg navbar-dark bg-dark&amp;quot;&amp;gt;\\n        &amp;lt;div class=&amp;quot;container-fluid&amp;quot;&amp;gt;\\n            &amp;lt;a class=&amp;quot;navbar-brand&amp;quot; href=&amp;quot;/&amp;quot;&amp;gt;CleanSmrs&amp;lt;/a&amp;gt;\\n            &amp;lt;button class=&amp;quot;navbar-toggler&amp;quot; type=&amp;quot;button&amp;quot; data-bs-toggle=&amp;quot;collapse&amp;quot; data-bs-target=&amp;quot;#navbarNav&amp;quot; aria-controls=&amp;quot;navbarNav&amp;quot; aria-expanded=&amp;quot;false&amp;quot; aria-label=&amp;quot;Toggle navigation&amp;quot;&amp;gt;\\n         ...&amp;quot;alert alert-success&amp;quot; role=&amp;quot;alert&amp;quot;&amp;gt;\\n            Registration successful!\\n        &amp;lt;/div&amp;gt;\\n    \\n\\n\\n&amp;lt;form class=&amp;quot;needs-validation&amp;quot; action=&amp;quot;/register/&amp;quot; method=&amp;quot;post&amp;quot; novalidate&amp;gt;\\n    &amp;lt;input type=&amp;quot;hidden&amp;quot; name=&amp;quot;csrfmiddlewaretoken&amp;quot; value=&amp;quot;RGhaJggPoVtBidyBzZtskvxZBDWSZIVkbsMO1sgDv1U4rAvtgzfoFfA5g6qQCljY&amp;quot;&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;username&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Username:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;text&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;username&amp;quot; name=&amp;quot;username&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;email&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Email:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;email&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;email&amp;quot; name=&amp;quot;email&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;password&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Password:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;password&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;password&amp;quot; name=&amp;quot;password&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;button type=&amp;quot;submit&amp;quot; class=&amp;quot;btn btn-primary&amp;quot;&amp;gt;Register&amp;lt;/button&amp;gt;\\n&amp;lt;/form&amp;gt;\\n\\n&amp;lt;div class=&amp;quot;mt-3&amp;quot;&amp;gt;\\n    &amp;lt;p&amp;gt;Already have an account? &amp;lt;a href=&amp;quot;/signin/&amp;quot;&amp;gt;Sign in&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;\\n&amp;lt;/div&amp;gt;\\n\\n\\n    &amp;lt;/div&amp;gt;\\n\\n    &amp;lt;script src=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;\\n&amp;lt;/body&amp;gt;\\n&amp;lt;/html&amp;gt;\\n\\n&amp;#x27; = &amp;lt;HttpResponse status_code=200, &amp;quot;text/html; charset=utf-8&amp;quot;&amp;gt;.content\n\ntest/test_automated.py:55: AssertionError\n&#34;}], &#34;test/test_automated.py::TestRegistration::test_invalid_registration[password-weak-Password is too weak.]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestRegistration::test_invalid_registration[password-weak-Password is too weak.]&#34;, &#34;duration&#34;: &#34;674 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestRegistration::test_invalid_registration[password-weak-Password is too weak.]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;674 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;self = &amp;lt;test.test_automated.TestRegistration object at 0x109c58bc0&amp;gt;\nclient = &amp;lt;django.test.client.Client object at 0x10bbb5ee0&amp;gt;\nvalid_user_data = {&amp;#x27;email&amp;#x27;: &amp;#x27;test@example.com&amp;#x27;, &amp;#x27;password&amp;#x27;: &amp;#x27;testpassword123&amp;#x27;, &amp;#x27;username&amp;#x27;: &amp;#x27;testuser&amp;#x27;}\nfield = &amp;#x27;password&amp;#x27;, value = &amp;#x27;weak&amp;#x27;, expected_error = &amp;#x27;Password is too weak.&amp;#x27;\n\n    @pytest.mark.parametrize(&amp;quot;field,value,expected_error&amp;quot;, [\n        (&amp;#x27;username&amp;#x27;, &amp;#x27;&amp;#x27;, &amp;quot;Username, email, and password are required.&amp;quot;),\n        (&amp;#x27;email&amp;#x27;, &amp;#x27;invalid&amp;#x27;, &amp;quot;Enter a valid email address.&amp;quot;),\n        (&amp;#x27;password&amp;#x27;, &amp;#x27;weak&amp;#x27;, &amp;quot;Password is too weak.&amp;quot;)\n    ])\n    def test_invalid_registration(self, client, valid_user_data, field, value, expected_error):\n        &amp;quot;&amp;quot;&amp;quot;Test registration with invalid data&amp;quot;&amp;quot;&amp;quot;\n        test_data = valid_user_data.copy()\n        test_data[field] = value\n        response = client.post(reverse(&amp;#x27;register&amp;#x27;), data=test_data, follow=True)\n        assert response.status_code == 200\n&amp;gt;       assert expected_error in str(response.content)\nE       assert &amp;#x27;Password is too weak.&amp;#x27; in &amp;#x27;b\\&amp;#x27;&amp;lt;!--Register.html--&amp;gt;\\\\n&amp;lt;!DOCTYPE html&amp;gt;\\\\n&amp;lt;html lang=&amp;quot;en&amp;quot;&amp;gt;\\\\n&amp;lt;head&amp;gt;\\\\n    &amp;lt;meta charset=&amp;quot;UTF-8&amp;quot;&amp;gt;\\\\n    &amp;lt;meta name=&amp;quot;viewport&amp;quot; content=&amp;quot;width=device-width, initial-scale=1.0&amp;quot;&amp;gt;\\\\n    &amp;lt;title&amp;gt;Register&amp;lt;/title&amp;gt;\\\\n    &amp;lt;link href=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css&amp;quot; rel=&amp;quot;stylesheet&amp;quot;&amp;gt;\\\\n    &amp;lt;link rel=&amp;quot;stylesheet&amp;quot; href=&amp;quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css&amp;quot; integrity=&amp;quot;sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==&amp;quot; crossorigin=&amp;quot;anonymous&amp;quot; referrerpolicy=&amp;quot;no-referrer&amp;quot; /&amp;gt;\\\\n&amp;lt;/head&amp;gt;\\\\n&amp;lt;style&amp;gt;\\\\n    .nav-link.btn{\\\\n        color: #fff;\\\\n        background: purple;\\\\n        padding: 4px 20px;\\\\n        margin-right: 15px;\\\\n    }\\\\n\\\\n    .nav-item:not(.btn, :last-child) {\\\\n   border-right: 1px solid #fff;\\\\n    }\\\\n&amp;lt;/style&amp;gt;\\\\n&amp;lt;body&amp;gt;\\\\n    &amp;lt;nav class=&amp;quot;navbar navbar-expand-lg navbar-dark bg-dark&amp;quot;&amp;gt;\\\\n        &amp;lt;div class=&amp;quot;container-fluid&amp;quot;&amp;gt;\\\\n            &amp;lt;a class=&amp;quot;navbar-brand&amp;quot; href=&amp;quot;/&amp;quot;&amp;gt;CleanSmrs&amp;lt;/a&amp;gt;\\\\n            &amp;lt;button class=&amp;quot;navbar-toggler&amp;quot; type=&amp;quot;button&amp;quot; data-bs-toggle=&amp;quot;collapse&amp;quot; data-bs-target=&amp;quot;#navbarNav&amp;quot; aria-controls=&amp;quot;navbarNav&amp;quot; aria-expanded=&amp;quot;false&amp;quot; aria-label=&amp;quot;To...\\n            Registration successful!\\\\n        &amp;lt;/div&amp;gt;\\\\n    \\\\n\\\\n\\\\n&amp;lt;form class=&amp;quot;needs-validation&amp;quot; action=&amp;quot;/register/&amp;quot; method=&amp;quot;post&amp;quot; novalidate&amp;gt;\\\\n    &amp;lt;input type=&amp;quot;hidden&amp;quot; name=&amp;quot;csrfmiddlewaretoken&amp;quot; value=&amp;quot;CceWbiTgHzVvVN931blNdeJxbLWt1R60nSsFiGumlzMOXtQRPADcINWz17MjrCvO&amp;quot;&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;username&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Username:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;text&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;username&amp;quot; name=&amp;quot;username&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;email&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Email:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;email&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;email&amp;quot; name=&amp;quot;email&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;password&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Password:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;password&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;password&amp;quot; name=&amp;quot;password&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;button type=&amp;quot;submit&amp;quot; class=&amp;quot;btn btn-primary&amp;quot;&amp;gt;Register&amp;lt;/button&amp;gt;\\\\n&amp;lt;/form&amp;gt;\\\\n\\\\n&amp;lt;div class=&amp;quot;mt-3&amp;quot;&amp;gt;\\\\n    &amp;lt;p&amp;gt;Already have an account? &amp;lt;a href=&amp;quot;/signin/&amp;quot;&amp;gt;Sign in&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;\\\\n&amp;lt;/div&amp;gt;\\\\n\\\\n\\\\n    &amp;lt;/div&amp;gt;\\\\n\\\\n    &amp;lt;script src=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;\\\\n&amp;lt;/body&amp;gt;\\\\n&amp;lt;/html&amp;gt;\\\\n\\\\n\\&amp;#x27;&amp;#x27;\nE        +  where &amp;#x27;b\\&amp;#x27;&amp;lt;!--Register.html--&amp;gt;\\\\n&amp;lt;!DOCTYPE html&amp;gt;\\\\n&amp;lt;html lang=&amp;quot;en&amp;quot;&amp;gt;\\\\n&amp;lt;head&amp;gt;\\\\n    &amp;lt;meta charset=&amp;quot;UTF-8&amp;quot;&amp;gt;\\\\n    &amp;lt;meta name=&amp;quot;viewport&amp;quot; content=&amp;quot;width=device-width, initial-scale=1.0&amp;quot;&amp;gt;\\\\n    &amp;lt;title&amp;gt;Register&amp;lt;/title&amp;gt;\\\\n    &amp;lt;link href=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css&amp;quot; rel=&amp;quot;stylesheet&amp;quot;&amp;gt;\\\\n    &amp;lt;link rel=&amp;quot;stylesheet&amp;quot; href=&amp;quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css&amp;quot; integrity=&amp;quot;sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==&amp;quot; crossorigin=&amp;quot;anonymous&amp;quot; referrerpolicy=&amp;quot;no-referrer&amp;quot; /&amp;gt;\\\\n&amp;lt;/head&amp;gt;\\\\n&amp;lt;style&amp;gt;\\\\n    .nav-link.btn{\\\\n        color: #fff;\\\\n        background: purple;\\\\n        padding: 4px 20px;\\\\n        margin-right: 15px;\\\\n    }\\\\n\\\\n    .nav-item:not(.btn, :last-child) {\\\\n   border-right: 1px solid #fff;\\\\n    }\\\\n&amp;lt;/style&amp;gt;\\\\n&amp;lt;body&amp;gt;\\\\n    &amp;lt;nav class=&amp;quot;navbar navbar-expand-lg navbar-dark bg-dark&amp;quot;&amp;gt;\\\\n        &amp;lt;div class=&amp;quot;container-fluid&amp;quot;&amp;gt;\\\\n            &amp;lt;a class=&amp;quot;navbar-brand&amp;quot; href=&amp;quot;/&amp;quot;&amp;gt;CleanSmrs&amp;lt;/a&amp;gt;\\\\n            &amp;lt;button class=&amp;quot;navbar-toggler&amp;quot; type=&amp;quot;button&amp;quot; data-bs-toggle=&amp;quot;collapse&amp;quot; data-bs-target=&amp;quot;#navbarNav&amp;quot; aria-controls=&amp;quot;navbarNav&amp;quot; aria-expanded=&amp;quot;false&amp;quot; aria-label=&amp;quot;To...\\n            Registration successful!\\\\n        &amp;lt;/div&amp;gt;\\\\n    \\\\n\\\\n\\\\n&amp;lt;form class=&amp;quot;needs-validation&amp;quot; action=&amp;quot;/register/&amp;quot; method=&amp;quot;post&amp;quot; novalidate&amp;gt;\\\\n    &amp;lt;input type=&amp;quot;hidden&amp;quot; name=&amp;quot;csrfmiddlewaretoken&amp;quot; value=&amp;quot;CceWbiTgHzVvVN931blNdeJxbLWt1R60nSsFiGumlzMOXtQRPADcINWz17MjrCvO&amp;quot;&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;username&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Username:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;text&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;username&amp;quot; name=&amp;quot;username&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;email&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Email:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;email&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;email&amp;quot; name=&amp;quot;email&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\\\n        &amp;lt;label for=&amp;quot;password&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Password:&amp;lt;/label&amp;gt;\\\\n        &amp;lt;input type=&amp;quot;password&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;password&amp;quot; name=&amp;quot;password&amp;quot; required&amp;gt;\\\\n    &amp;lt;/div&amp;gt;\\\\n    &amp;lt;button type=&amp;quot;submit&amp;quot; class=&amp;quot;btn btn-primary&amp;quot;&amp;gt;Register&amp;lt;/button&amp;gt;\\\\n&amp;lt;/form&amp;gt;\\\\n\\\\n&amp;lt;div class=&amp;quot;mt-3&amp;quot;&amp;gt;\\\\n    &amp;lt;p&amp;gt;Already have an account? &amp;lt;a href=&amp;quot;/signin/&amp;quot;&amp;gt;Sign in&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;\\\\n&amp;lt;/div&amp;gt;\\\\n\\\\n\\\\n    &amp;lt;/div&amp;gt;\\\\n\\\\n    &amp;lt;script src=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;\\\\n&amp;lt;/body&amp;gt;\\\\n&amp;lt;/html&amp;gt;\\\\n\\\\n\\&amp;#x27;&amp;#x27; = str(b&amp;#x27;&amp;lt;!--Register.html--&amp;gt;\\n&amp;lt;!DOCTYPE html&amp;gt;\\n&amp;lt;html lang=&amp;quot;en&amp;quot;&amp;gt;\\n&amp;lt;head&amp;gt;\\n    &amp;lt;meta charset=&amp;quot;UTF-8&amp;quot;&amp;gt;\\n    &amp;lt;meta name=&amp;quot;viewport&amp;quot; content=&amp;quot;width=device-width, initial-scale=1.0&amp;quot;&amp;gt;\\n    &amp;lt;title&amp;gt;Register&amp;lt;/title&amp;gt;\\n    &amp;lt;link href=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css&amp;quot; rel=&amp;quot;stylesheet&amp;quot;&amp;gt;\\n    &amp;lt;link rel=&amp;quot;stylesheet&amp;quot; href=&amp;quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css&amp;quot; integrity=&amp;quot;sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==&amp;quot; crossorigin=&amp;quot;anonymous&amp;quot; referrerpolicy=&amp;quot;no-referrer&amp;quot; /&amp;gt;\\n&amp;lt;/head&amp;gt;\\n&amp;lt;style&amp;gt;\\n    .nav-link.btn{\\n        color: #fff;\\n        background: purple;\\n        padding: 4px 20px;\\n        margin-right: 15px;\\n    }\\n\\n    .nav-item:not(.btn, :last-child) {\\n   border-right: 1px solid #fff;\\n    }\\n&amp;lt;/style&amp;gt;\\n&amp;lt;body&amp;gt;\\n    &amp;lt;nav class=&amp;quot;navbar navbar-expand-lg navbar-dark bg-dark&amp;quot;&amp;gt;\\n        &amp;lt;div class=&amp;quot;container-fluid&amp;quot;&amp;gt;\\n            &amp;lt;a class=&amp;quot;navbar-brand&amp;quot; href=&amp;quot;/&amp;quot;&amp;gt;CleanSmrs&amp;lt;/a&amp;gt;\\n            &amp;lt;button class=&amp;quot;navbar-toggler&amp;quot; type=&amp;quot;button&amp;quot; data-bs-toggle=&amp;quot;collapse&amp;quot; data-bs-target=&amp;quot;#navbarNav&amp;quot; aria-controls=&amp;quot;navbarNav&amp;quot; aria-expanded=&amp;quot;false&amp;quot; aria-label=&amp;quot;Toggle navigation&amp;quot;&amp;gt;\\n         ...&amp;quot;alert alert-success&amp;quot; role=&amp;quot;alert&amp;quot;&amp;gt;\\n            Registration successful!\\n        &amp;lt;/div&amp;gt;\\n    \\n\\n\\n&amp;lt;form class=&amp;quot;needs-validation&amp;quot; action=&amp;quot;/register/&amp;quot; method=&amp;quot;post&amp;quot; novalidate&amp;gt;\\n    &amp;lt;input type=&amp;quot;hidden&amp;quot; name=&amp;quot;csrfmiddlewaretoken&amp;quot; value=&amp;quot;CceWbiTgHzVvVN931blNdeJxbLWt1R60nSsFiGumlzMOXtQRPADcINWz17MjrCvO&amp;quot;&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;username&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Username:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;text&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;username&amp;quot; name=&amp;quot;username&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;email&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Email:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;email&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;email&amp;quot; name=&amp;quot;email&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;password&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Password:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;password&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;password&amp;quot; name=&amp;quot;password&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;button type=&amp;quot;submit&amp;quot; class=&amp;quot;btn btn-primary&amp;quot;&amp;gt;Register&amp;lt;/button&amp;gt;\\n&amp;lt;/form&amp;gt;\\n\\n&amp;lt;div class=&amp;quot;mt-3&amp;quot;&amp;gt;\\n    &amp;lt;p&amp;gt;Already have an account? &amp;lt;a href=&amp;quot;/signin/&amp;quot;&amp;gt;Sign in&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;\\n&amp;lt;/div&amp;gt;\\n\\n\\n    &amp;lt;/div&amp;gt;\\n\\n    &amp;lt;script src=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;\\n&amp;lt;/body&amp;gt;\\n&amp;lt;/html&amp;gt;\\n\\n&amp;#x27;)\nE        +    where b&amp;#x27;&amp;lt;!--Register.html--&amp;gt;\\n&amp;lt;!DOCTYPE html&amp;gt;\\n&amp;lt;html lang=&amp;quot;en&amp;quot;&amp;gt;\\n&amp;lt;head&amp;gt;\\n    &amp;lt;meta charset=&amp;quot;UTF-8&amp;quot;&amp;gt;\\n    &amp;lt;meta name=&amp;quot;viewport&amp;quot; content=&amp;quot;width=device-width, initial-scale=1.0&amp;quot;&amp;gt;\\n    &amp;lt;title&amp;gt;Register&amp;lt;/title&amp;gt;\\n    &amp;lt;link href=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css&amp;quot; rel=&amp;quot;stylesheet&amp;quot;&amp;gt;\\n    &amp;lt;link rel=&amp;quot;stylesheet&amp;quot; href=&amp;quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css&amp;quot; integrity=&amp;quot;sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==&amp;quot; crossorigin=&amp;quot;anonymous&amp;quot; referrerpolicy=&amp;quot;no-referrer&amp;quot; /&amp;gt;\\n&amp;lt;/head&amp;gt;\\n&amp;lt;style&amp;gt;\\n    .nav-link.btn{\\n        color: #fff;\\n        background: purple;\\n        padding: 4px 20px;\\n        margin-right: 15px;\\n    }\\n\\n    .nav-item:not(.btn, :last-child) {\\n   border-right: 1px solid #fff;\\n    }\\n&amp;lt;/style&amp;gt;\\n&amp;lt;body&amp;gt;\\n    &amp;lt;nav class=&amp;quot;navbar navbar-expand-lg navbar-dark bg-dark&amp;quot;&amp;gt;\\n        &amp;lt;div class=&amp;quot;container-fluid&amp;quot;&amp;gt;\\n            &amp;lt;a class=&amp;quot;navbar-brand&amp;quot; href=&amp;quot;/&amp;quot;&amp;gt;CleanSmrs&amp;lt;/a&amp;gt;\\n            &amp;lt;button class=&amp;quot;navbar-toggler&amp;quot; type=&amp;quot;button&amp;quot; data-bs-toggle=&amp;quot;collapse&amp;quot; data-bs-target=&amp;quot;#navbarNav&amp;quot; aria-controls=&amp;quot;navbarNav&amp;quot; aria-expanded=&amp;quot;false&amp;quot; aria-label=&amp;quot;Toggle navigation&amp;quot;&amp;gt;\\n         ...&amp;quot;alert alert-success&amp;quot; role=&amp;quot;alert&amp;quot;&amp;gt;\\n            Registration successful!\\n        &amp;lt;/div&amp;gt;\\n    \\n\\n\\n&amp;lt;form class=&amp;quot;needs-validation&amp;quot; action=&amp;quot;/register/&amp;quot; method=&amp;quot;post&amp;quot; novalidate&amp;gt;\\n    &amp;lt;input type=&amp;quot;hidden&amp;quot; name=&amp;quot;csrfmiddlewaretoken&amp;quot; value=&amp;quot;CceWbiTgHzVvVN931blNdeJxbLWt1R60nSsFiGumlzMOXtQRPADcINWz17MjrCvO&amp;quot;&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;username&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Username:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;text&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;username&amp;quot; name=&amp;quot;username&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;email&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Email:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;email&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;email&amp;quot; name=&amp;quot;email&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;div class=&amp;quot;mb-3&amp;quot;&amp;gt;\\n        &amp;lt;label for=&amp;quot;password&amp;quot; class=&amp;quot;form-label&amp;quot;&amp;gt;Password:&amp;lt;/label&amp;gt;\\n        &amp;lt;input type=&amp;quot;password&amp;quot; class=&amp;quot;form-control&amp;quot; id=&amp;quot;password&amp;quot; name=&amp;quot;password&amp;quot; required&amp;gt;\\n    &amp;lt;/div&amp;gt;\\n    &amp;lt;button type=&amp;quot;submit&amp;quot; class=&amp;quot;btn btn-primary&amp;quot;&amp;gt;Register&amp;lt;/button&amp;gt;\\n&amp;lt;/form&amp;gt;\\n\\n&amp;lt;div class=&amp;quot;mt-3&amp;quot;&amp;gt;\\n    &amp;lt;p&amp;gt;Already have an account? &amp;lt;a href=&amp;quot;/signin/&amp;quot;&amp;gt;Sign in&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;\\n&amp;lt;/div&amp;gt;\\n\\n\\n    &amp;lt;/div&amp;gt;\\n\\n    &amp;lt;script src=&amp;quot;https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js&amp;quot;&amp;gt;&amp;lt;/script&amp;gt;\\n&amp;lt;/body&amp;gt;\\n&amp;lt;/html&amp;gt;\\n\\n&amp;#x27; = &amp;lt;HttpResponse status_code=200, &amp;quot;text/html; charset=utf-8&amp;quot;&amp;gt;.content\n\ntest/test_automated.py:55: AssertionError\n&#34;}], &#34;test/test_automated.py::TestLogin::test_login_view&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestLogin::test_login_view&#34;, &#34;duration&#34;: &#34;5 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestLogin::test_login_view&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;5 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestLogin::test_successful_login&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestLogin::test_successful_login&#34;, &#34;duration&#34;: &#34;00:00:02&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestLogin::test_successful_login&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:02&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestLogin::test_invalid_login[credentials0-Invalid username or password]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestLogin::test_invalid_login[credentials0-Invalid username or password]&#34;, &#34;duration&#34;: &#34;00:00:02&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestLogin::test_invalid_login[credentials0-Invalid username or password]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:02&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stdout call -----------------------------\nAuthentication failed for user wrong.\n\n------------------------------ Captured log call -------------------------------\nWARNING  accounts.views:views.py:322 Authentication failed for username: wrong\n\n&#34;}], &#34;test/test_automated.py::TestLogin::test_invalid_login[credentials1-Invalid username or password]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestLogin::test_invalid_login[credentials1-Invalid username or password]&#34;, &#34;duration&#34;: &#34;00:00:02&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestLogin::test_invalid_login[credentials1-Invalid username or password]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:02&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;----------------------------- Captured stdout call -----------------------------\nAuthentication failed for user testuser.\n\n------------------------------ Captured log call -------------------------------\nWARNING  accounts.views:views.py:322 Authentication failed for username: testuser\n\n&#34;}], &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[test-False-Password length is minimum of 8 characters and maximum of 20 characters long.]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[test-False-Password length is minimum of 8 characters and maximum of 20 characters long.]&#34;, &#34;duration&#34;: &#34;628 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestPasswordValidation::test_password_strength[test-False-Password length is minimum of 8 characters and maximum of 20 characters long.]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;628 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;self = &amp;lt;test.test_automated.TestPasswordValidation object at 0x109c59bb0&amp;gt;\nclient = &amp;lt;django.test.client.Client object at 0x10bde01a0&amp;gt;, password = &amp;#x27;test&amp;#x27;\nvalid = False\nexpected_error = &amp;#x27;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;#x27;\n\n    @pytest.mark.parametrize(&amp;quot;password,valid,expected_error&amp;quot;, [\n        (&amp;#x27;test&amp;#x27;, False, &amp;quot;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;quot;),\n        (&amp;#x27;testwithlongpasswordthanexpectednow&amp;#x27;, False, &amp;quot;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;quot;),\n        (&amp;#x27;12345&amp;#x27;, False, &amp;quot;Password is too weak.&amp;quot;),\n        (&amp;#x27;abcde&amp;#x27;, False, &amp;quot;Password is too weak.&amp;quot;),\n        (&amp;#x27;testuser&amp;#x27;, False, &amp;quot;Username can&amp;#x27;t be same as password.&amp;quot;),\n        (&amp;#x27;testpassword123&amp;#x27;, True, None),\n    ])\n    def test_password_strength(self, client, password, valid, expected_error):\n        &amp;quot;&amp;quot;&amp;quot;Test password strength requirements&amp;quot;&amp;quot;&amp;quot;\n        response = client.post(reverse(&amp;#x27;register&amp;#x27;), {\n            &amp;#x27;username&amp;#x27;: &amp;#x27;testuser&amp;#x27;,\n            &amp;#x27;email&amp;#x27;: &amp;#x27;test@example.com&amp;#x27;,\n            &amp;#x27;password&amp;#x27;: password\n        }, follow=True)\n        user_exists = CustomUser.objects.filter(username=&amp;#x27;testuser&amp;#x27;).exists()\n&amp;gt;       assert user_exists == valid\nE       assert True == False\n\ntest/test_automated.py:114: AssertionError\n&#34;}], &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[testwithlongpasswordthanexpectednow-False-Password length is minimum of 8 characters and maximum of 20 characters long.]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[testwithlongpasswordthanexpectednow-False-Password length is minimum of 8 characters and maximum of 20 characters long.]&#34;, &#34;duration&#34;: &#34;624 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestPasswordValidation::test_password_strength[testwithlongpasswordthanexpectednow-False-Password length is minimum of 8 characters and maximum of 20 characters long.]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;624 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;self = &amp;lt;test.test_automated.TestPasswordValidation object at 0x109c59d00&amp;gt;\nclient = &amp;lt;django.test.client.Client object at 0x109eb4ef0&amp;gt;\npassword = &amp;#x27;testwithlongpasswordthanexpectednow&amp;#x27;, valid = False\nexpected_error = &amp;#x27;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;#x27;\n\n    @pytest.mark.parametrize(&amp;quot;password,valid,expected_error&amp;quot;, [\n        (&amp;#x27;test&amp;#x27;, False, &amp;quot;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;quot;),\n        (&amp;#x27;testwithlongpasswordthanexpectednow&amp;#x27;, False, &amp;quot;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;quot;),\n        (&amp;#x27;12345&amp;#x27;, False, &amp;quot;Password is too weak.&amp;quot;),\n        (&amp;#x27;abcde&amp;#x27;, False, &amp;quot;Password is too weak.&amp;quot;),\n        (&amp;#x27;testuser&amp;#x27;, False, &amp;quot;Username can&amp;#x27;t be same as password.&amp;quot;),\n        (&amp;#x27;testpassword123&amp;#x27;, True, None),\n    ])\n    def test_password_strength(self, client, password, valid, expected_error):\n        &amp;quot;&amp;quot;&amp;quot;Test password strength requirements&amp;quot;&amp;quot;&amp;quot;\n        response = client.post(reverse(&amp;#x27;register&amp;#x27;), {\n            &amp;#x27;username&amp;#x27;: &amp;#x27;testuser&amp;#x27;,\n            &amp;#x27;email&amp;#x27;: &amp;#x27;test@example.com&amp;#x27;,\n            &amp;#x27;password&amp;#x27;: password\n        }, follow=True)\n        user_exists = CustomUser.objects.filter(username=&amp;#x27;testuser&amp;#x27;).exists()\n&amp;gt;       assert user_exists == valid\nE       assert True == False\n\ntest/test_automated.py:114: AssertionError\n&#34;}], &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[12345-False-Password is too weak.]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[12345-False-Password is too weak.]&#34;, &#34;duration&#34;: &#34;636 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestPasswordValidation::test_password_strength[12345-False-Password is too weak.]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;636 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;self = &amp;lt;test.test_automated.TestPasswordValidation object at 0x109c59eb0&amp;gt;\nclient = &amp;lt;django.test.client.Client object at 0x10bde1af0&amp;gt;, password = &amp;#x27;12345&amp;#x27;\nvalid = False, expected_error = &amp;#x27;Password is too weak.&amp;#x27;\n\n    @pytest.mark.parametrize(&amp;quot;password,valid,expected_error&amp;quot;, [\n        (&amp;#x27;test&amp;#x27;, False, &amp;quot;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;quot;),\n        (&amp;#x27;testwithlongpasswordthanexpectednow&amp;#x27;, False, &amp;quot;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;quot;),\n        (&amp;#x27;12345&amp;#x27;, False, &amp;quot;Password is too weak.&amp;quot;),\n        (&amp;#x27;abcde&amp;#x27;, False, &amp;quot;Password is too weak.&amp;quot;),\n        (&amp;#x27;testuser&amp;#x27;, False, &amp;quot;Username can&amp;#x27;t be same as password.&amp;quot;),\n        (&amp;#x27;testpassword123&amp;#x27;, True, None),\n    ])\n    def test_password_strength(self, client, password, valid, expected_error):\n        &amp;quot;&amp;quot;&amp;quot;Test password strength requirements&amp;quot;&amp;quot;&amp;quot;\n        response = client.post(reverse(&amp;#x27;register&amp;#x27;), {\n            &amp;#x27;username&amp;#x27;: &amp;#x27;testuser&amp;#x27;,\n            &amp;#x27;email&amp;#x27;: &amp;#x27;test@example.com&amp;#x27;,\n            &amp;#x27;password&amp;#x27;: password\n        }, follow=True)\n        user_exists = CustomUser.objects.filter(username=&amp;#x27;testuser&amp;#x27;).exists()\n&amp;gt;       assert user_exists == valid\nE       assert True == False\n\ntest/test_automated.py:114: AssertionError\n&#34;}], &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[abcde-False-Password is too weak.]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[abcde-False-Password is too weak.]&#34;, &#34;duration&#34;: &#34;668 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestPasswordValidation::test_password_strength[abcde-False-Password is too weak.]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;668 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;self = &amp;lt;test.test_automated.TestPasswordValidation object at 0x109c59f40&amp;gt;\nclient = &amp;lt;django.test.client.Client object at 0x10bd7f5f0&amp;gt;, password = &amp;#x27;abcde&amp;#x27;\nvalid = False, expected_error = &amp;#x27;Password is too weak.&amp;#x27;\n\n    @pytest.mark.parametrize(&amp;quot;password,valid,expected_error&amp;quot;, [\n        (&amp;#x27;test&amp;#x27;, False, &amp;quot;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;quot;),\n        (&amp;#x27;testwithlongpasswordthanexpectednow&amp;#x27;, False, &amp;quot;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;quot;),\n        (&amp;#x27;12345&amp;#x27;, False, &amp;quot;Password is too weak.&amp;quot;),\n        (&amp;#x27;abcde&amp;#x27;, False, &amp;quot;Password is too weak.&amp;quot;),\n        (&amp;#x27;testuser&amp;#x27;, False, &amp;quot;Username can&amp;#x27;t be same as password.&amp;quot;),\n        (&amp;#x27;testpassword123&amp;#x27;, True, None),\n    ])\n    def test_password_strength(self, client, password, valid, expected_error):\n        &amp;quot;&amp;quot;&amp;quot;Test password strength requirements&amp;quot;&amp;quot;&amp;quot;\n        response = client.post(reverse(&amp;#x27;register&amp;#x27;), {\n            &amp;#x27;username&amp;#x27;: &amp;#x27;testuser&amp;#x27;,\n            &amp;#x27;email&amp;#x27;: &amp;#x27;test@example.com&amp;#x27;,\n            &amp;#x27;password&amp;#x27;: password\n        }, follow=True)\n        user_exists = CustomUser.objects.filter(username=&amp;#x27;testuser&amp;#x27;).exists()\n&amp;gt;       assert user_exists == valid\nE       assert True == False\n\ntest/test_automated.py:114: AssertionError\n&#34;}], &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[testuser-False-Username can&#39;t be same as password.]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[testuser-False-Username can&#39;t be same as password.]&#34;, &#34;duration&#34;: &#34;660 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestPasswordValidation::test_password_strength[testuser-False-Username can&#39;t be same as password.]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;660 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;self = &amp;lt;test.test_automated.TestPasswordValidation object at 0x109c59fd0&amp;gt;\nclient = &amp;lt;django.test.client.Client object at 0x10a060c20&amp;gt;\npassword = &amp;#x27;testuser&amp;#x27;, valid = False\nexpected_error = &amp;quot;Username can&amp;#x27;t be same as password.&amp;quot;\n\n    @pytest.mark.parametrize(&amp;quot;password,valid,expected_error&amp;quot;, [\n        (&amp;#x27;test&amp;#x27;, False, &amp;quot;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;quot;),\n        (&amp;#x27;testwithlongpasswordthanexpectednow&amp;#x27;, False, &amp;quot;Password length is minimum of 8 characters and maximum of 20 characters long.&amp;quot;),\n        (&amp;#x27;12345&amp;#x27;, False, &amp;quot;Password is too weak.&amp;quot;),\n        (&amp;#x27;abcde&amp;#x27;, False, &amp;quot;Password is too weak.&amp;quot;),\n        (&amp;#x27;testuser&amp;#x27;, False, &amp;quot;Username can&amp;#x27;t be same as password.&amp;quot;),\n        (&amp;#x27;testpassword123&amp;#x27;, True, None),\n    ])\n    def test_password_strength(self, client, password, valid, expected_error):\n        &amp;quot;&amp;quot;&amp;quot;Test password strength requirements&amp;quot;&amp;quot;&amp;quot;\n        response = client.post(reverse(&amp;#x27;register&amp;#x27;), {\n            &amp;#x27;username&amp;#x27;: &amp;#x27;testuser&amp;#x27;,\n            &amp;#x27;email&amp;#x27;: &amp;#x27;test@example.com&amp;#x27;,\n            &amp;#x27;password&amp;#x27;: password\n        }, follow=True)\n        user_exists = CustomUser.objects.filter(username=&amp;#x27;testuser&amp;#x27;).exists()\n&amp;gt;       assert user_exists == valid\nE       assert True == False\n\ntest/test_automated.py:114: AssertionError\n&#34;}], &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[testpassword123-True-None]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestPasswordValidation::test_password_strength[testpassword123-True-None]&#34;, &#34;duration&#34;: &#34;620 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestPasswordValidation::test_password_strength[testpassword123-True-None]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;620 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[1234567-False]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[1234567-False]&#34;, &#34;duration&#34;: &#34;632 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[1234567-False]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;632 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;self = &amp;lt;test.test_automated.TestPasswordValidation object at 0x109c5a450&amp;gt;\nclient = &amp;lt;django.test.client.Client object at 0x10bd23f20&amp;gt;, password = &amp;#x27;1234567&amp;#x27;\nvalid = False\n\n    @pytest.mark.parametrize(&amp;quot;password,valid&amp;quot;, [\n        (&amp;#x27;1234567&amp;#x27;, False),    # 7 chars (1 below min)\n        (&amp;#x27;12345678&amp;#x27;, True),    # 8 chars (exact min)\n        (&amp;#x27;12345678910&amp;#x27;, True),    # 11 chars (between boundary min)\n        (&amp;#x27;12345678901234567890&amp;#x27;, True),   # 20 chars (exact max)\n        (&amp;#x27;123456789012345678901&amp;#x27;, False)  # 21 chars (1 above max)\n    ])\n    def test_password_length_boundaries(self, client, password, valid):\n        &amp;quot;&amp;quot;&amp;quot;Test password length boundary values&amp;quot;&amp;quot;&amp;quot;\n        response = client.post(reverse(&amp;#x27;register&amp;#x27;), {\n            &amp;#x27;username&amp;#x27;: f&amp;#x27;user_{len(password)}&amp;#x27;,\n            &amp;#x27;email&amp;#x27;: f&amp;#x27;user_{len(password)}@example.com&amp;#x27;,\n            &amp;#x27;password&amp;#x27;: password,\n            &amp;#x27;password2&amp;#x27;: password\n        }, follow=True)\n&amp;gt;       assert CustomUser.objects.filter(username=f&amp;#x27;user_{len(password)}&amp;#x27;).exists() == valid\nE       AssertionError: assert True == False\nE        +  where True = exists()\nE        +    where exists = &amp;lt;QuerySet [&amp;lt;CustomUser: user_7&amp;gt;]&amp;gt;.exists\nE        +      where &amp;lt;QuerySet [&amp;lt;CustomUser: user_7&amp;gt;]&amp;gt; = filter(username=&amp;#x27;user_7&amp;#x27;)\nE        +        where filter = &amp;lt;accounts.models.CustomUserManager object at 0x10bbfb200&amp;gt;.filter\nE        +          where &amp;lt;accounts.models.CustomUserManager object at 0x10bbfb200&amp;gt; = CustomUser.objects\n\ntest/test_automated.py:133: AssertionError\n&#34;}], &#34;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[12345678-True]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[12345678-True]&#34;, &#34;duration&#34;: &#34;615 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[12345678-True]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;615 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[12345678910-True]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[12345678910-True]&#34;, &#34;duration&#34;: &#34;638 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[12345678910-True]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;638 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[12345678901234567890-True]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[12345678901234567890-True]&#34;, &#34;duration&#34;: &#34;629 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[12345678901234567890-True]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;629 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[123456789012345678901-False]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[123456789012345678901-False]&#34;, &#34;duration&#34;: &#34;643 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestPasswordValidation::test_password_length_boundaries[123456789012345678901-False]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;643 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;self = &amp;lt;test.test_automated.TestPasswordValidation object at 0x109c5a870&amp;gt;\nclient = &amp;lt;django.test.client.Client object at 0x10bde1190&amp;gt;\npassword = &amp;#x27;123456789012345678901&amp;#x27;, valid = False\n\n    @pytest.mark.parametrize(&amp;quot;password,valid&amp;quot;, [\n        (&amp;#x27;1234567&amp;#x27;, False),    # 7 chars (1 below min)\n        (&amp;#x27;12345678&amp;#x27;, True),    # 8 chars (exact min)\n        (&amp;#x27;12345678910&amp;#x27;, True),    # 11 chars (between boundary min)\n        (&amp;#x27;12345678901234567890&amp;#x27;, True),   # 20 chars (exact max)\n        (&amp;#x27;123456789012345678901&amp;#x27;, False)  # 21 chars (1 above max)\n    ])\n    def test_password_length_boundaries(self, client, password, valid):\n        &amp;quot;&amp;quot;&amp;quot;Test password length boundary values&amp;quot;&amp;quot;&amp;quot;\n        response = client.post(reverse(&amp;#x27;register&amp;#x27;), {\n            &amp;#x27;username&amp;#x27;: f&amp;#x27;user_{len(password)}&amp;#x27;,\n            &amp;#x27;email&amp;#x27;: f&amp;#x27;user_{len(password)}@example.com&amp;#x27;,\n            &amp;#x27;password&amp;#x27;: password,\n            &amp;#x27;password2&amp;#x27;: password\n        }, follow=True)\n&amp;gt;       assert CustomUser.objects.filter(username=f&amp;#x27;user_{len(password)}&amp;#x27;).exists() == valid\nE       AssertionError: assert True == False\nE        +  where True = exists()\nE        +    where exists = &amp;lt;QuerySet [&amp;lt;CustomUser: user_21&amp;gt;]&amp;gt;.exists\nE        +      where &amp;lt;QuerySet [&amp;lt;CustomUser: user_21&amp;gt;]&amp;gt; = filter(username=&amp;#x27;user_21&amp;#x27;)\nE        +        where filter = &amp;lt;accounts.models.CustomUserManager object at 0x10bbfb200&amp;gt;.filter\nE        +          where &amp;lt;accounts.models.CustomUserManager object at 0x10bbfb200&amp;gt; = CustomUser.objects\n\ntest/test_automated.py:133: AssertionError\n&#34;}], &#34;test/test_automated.py::TestUserWorkflow::test_complete_user_workflow&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestUserWorkflow::test_complete_user_workflow&#34;, &#34;duration&#34;: &#34;00:00:02&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestUserWorkflow::test_complete_user_workflow&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:02&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestCheckoutProcess::test_empty_cart_redirect&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestCheckoutProcess::test_empty_cart_redirect&#34;, &#34;duration&#34;: &#34;3 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestCheckoutProcess::test_empty_cart_redirect&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;3 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;self = &amp;lt;test.test_automated.TestCheckoutProcess object at 0x109c58d70&amp;gt;\nclient = &amp;lt;django.test.client.Client object at 0x10be1e000&amp;gt;\n\n    def test_empty_cart_redirect(self, client):\n        &amp;quot;&amp;quot;&amp;quot;Verify empty cart redirects to cart page&amp;quot;&amp;quot;&amp;quot;\n        response = client.get(reverse(&amp;#x27;checkout&amp;#x27;))\n&amp;gt;       assert response.status_code == 302\nE       assert 200 == 302\nE        +  where 200 = &amp;lt;HttpResponse status_code=200, &amp;quot;text/html; charset=utf-8&amp;quot;&amp;gt;.status_code\n\ntest/test_automated.py:201: AssertionError\n&#34;}], &#34;test/test_automated.py::TestProductValidation::test_invalid_product_not_displayed&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestProductValidation::test_invalid_product_not_displayed&#34;, &#34;duration&#34;: &#34;3 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestProductValidation::test_invalid_product_not_displayed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;3 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestCartFunctionality::test_cart_persistence&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestCartFunctionality::test_cart_persistence&#34;, &#34;duration&#34;: &#34;00:00:03&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestCartFunctionality::test_cart_persistence&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:03&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestCartFunctionality::test_add_single_product&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestCartFunctionality::test_add_single_product&#34;, &#34;duration&#34;: &#34;00:00:02&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestCartFunctionality::test_add_single_product&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:02&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestCartFunctionality::test_add_products_to_cart[products0]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestCartFunctionality::test_add_products_to_cart[products0]&#34;, &#34;duration&#34;: &#34;00:00:02&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestCartFunctionality::test_add_products_to_cart[products0]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:02&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;test/test_automated.py::TestCartFunctionality::test_add_products_to_cart[products1]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;test/test_automated.py::TestCartFunctionality::test_add_products_to_cart[products1]&#34;, &#34;duration&#34;: &#34;00:00:02&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;test/test_automated.py::TestCartFunctionality::test_add_products_to_cart[products1]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;00:00:02&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.--------------------------- Captured stderr teardown ---------------------------\nDestroying test database for alias &amp;#x27;default&amp;#x27;...\n&#34;}]}, &#34;renderCollapsed&#34;: [&#34;passed&#34;], &#34;initialSort&#34;: &#34;result&#34;, &#34;title&#34;: &#34;report.html&#34;}"></div>
+    <script>
+      (function(){function r(e,n,t){function o(i,f){if(!n[i]){if(!e[i]){var c="function"==typeof require&&require;if(!f&&c)return c(i,!0);if(u)return u(i,!0);var a=new Error("Cannot find module '"+i+"'");throw a.code="MODULE_NOT_FOUND",a}var p=n[i]={exports:{}};e[i][0].call(p.exports,function(r){var n=e[i][1][r];return o(n||r)},p,p.exports,r,e,n,t)}return n[i].exports}for(var u="function"==typeof require&&require,i=0;i<t.length;i++)o(t[i]);return o}return r})()({1:[function(require,module,exports){
+const { getCollapsedCategory, setCollapsedIds } = require('./storage.js')
+
+class DataManager {
+    setManager(data) {
+        const collapsedCategories = [...getCollapsedCategory(data.renderCollapsed)]
+        const collapsedIds = []
+        const tests = Object.values(data.tests).flat().map((test, index) => {
+            const collapsed = collapsedCategories.includes(test.result.toLowerCase())
+            const id = `test_${index}`
+            if (collapsed) {
+                collapsedIds.push(id)
+            }
+            return {
+                ...test,
+                id,
+                collapsed,
+            }
+        })
+        const dataBlob = { ...data, tests }
+        this.data = { ...dataBlob }
+        this.renderData = { ...dataBlob }
+        setCollapsedIds(collapsedIds)
+    }
+
+    get allData() {
+        return { ...this.data }
+    }
+
+    resetRender() {
+        this.renderData = { ...this.data }
+    }
+
+    setRender(data) {
+        this.renderData.tests = [...data]
+    }
+
+    toggleCollapsedItem(id) {
+        this.renderData.tests = this.renderData.tests.map((test) =>
+            test.id === id ? { ...test, collapsed: !test.collapsed } : test,
+        )
+    }
+
+    set allCollapsed(collapsed) {
+        this.renderData = { ...this.renderData, tests: [...this.renderData.tests.map((test) => (
+            { ...test, collapsed }
+        ))] }
+    }
+
+    get testSubset() {
+        return [...this.renderData.tests]
+    }
+
+    get environment() {
+        return this.renderData.environment
+    }
+
+    get initialSort() {
+        return this.data.initialSort
+    }
+}
+
+module.exports = {
+    manager: new DataManager(),
+}
+
+},{"./storage.js":8}],2:[function(require,module,exports){
+const mediaViewer = require('./mediaviewer.js')
+const templateEnvRow = document.getElementById('template_environment_row')
+const templateResult = document.getElementById('template_results-table__tbody')
+
+function htmlToElements(html) {
+    const temp = document.createElement('template')
+    temp.innerHTML = html
+    return temp.content.childNodes
+}
+
+const find = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return elem.querySelector(selector)
+}
+
+const findAll = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return [...elem.querySelectorAll(selector)]
+}
+
+const dom = {
+    getStaticRow: (key, value) => {
+        const envRow = templateEnvRow.content.cloneNode(true)
+        const isObj = typeof value === 'object' && value !== null
+        const values = isObj ? Object.keys(value).map((k) => `${k}: ${value[k]}`) : null
+
+        const valuesElement = htmlToElements(
+            values ? `<ul>${values.map((val) => `<li>${val}</li>`).join('')}<ul>` : `<div>${value}</div>`)[0]
+        const td = findAll('td', envRow)
+        td[0].textContent = key
+        td[1].appendChild(valuesElement)
+
+        return envRow
+    },
+    getResultTBody: ({ testId, id, log, extras, resultsTableRow, tableHtml, result, collapsed }) => {
+        const resultBody = templateResult.content.cloneNode(true)
+        resultBody.querySelector('tbody').classList.add(result.toLowerCase())
+        resultBody.querySelector('tbody').id = testId
+        resultBody.querySelector('.collapsible').dataset.id = id
+
+        resultsTableRow.forEach((html) => {
+            const t = document.createElement('template')
+            t.innerHTML = html
+            resultBody.querySelector('.collapsible').appendChild(t.content)
+        })
+
+        if (log) {
+            // Wrap lines starting with "E" with span.error to color those lines red
+            const wrappedLog = log.replace(/^E.*$/gm, (match) => `<span class="error">${match}</span>`)
+            resultBody.querySelector('.log').innerHTML = wrappedLog
+        } else {
+            resultBody.querySelector('.log').remove()
+        }
+
+        if (collapsed) {
+            resultBody.querySelector('.collapsible > td')?.classList.add('collapsed')
+            resultBody.querySelector('.extras-row').classList.add('hidden')
+        } else {
+            resultBody.querySelector('.collapsible > td')?.classList.remove('collapsed')
+        }
+
+        const media = []
+        extras?.forEach(({ name, format_type, content }) => {
+            if (['image', 'video'].includes(format_type)) {
+                media.push({ path: content, name, format_type })
+            }
+
+            if (format_type === 'html') {
+                resultBody.querySelector('.extraHTML').insertAdjacentHTML('beforeend', `<div>${content}</div>`)
+            }
+        })
+        mediaViewer.setup(resultBody, media)
+
+        // Add custom html from the pytest_html_results_table_html hook
+        tableHtml?.forEach((item) => {
+            resultBody.querySelector('td[class="extra"]').insertAdjacentHTML('beforeend', item)
+        })
+
+        return resultBody
+    },
+}
+
+module.exports = {
+    dom,
+    htmlToElements,
+    find,
+    findAll,
+}
+
+},{"./mediaviewer.js":6}],3:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const storageModule = require('./storage.js')
+
+const getFilteredSubSet = (filter) =>
+    manager.allData.tests.filter(({ result }) => filter.includes(result.toLowerCase()))
+
+const doInitFilter = () => {
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+}
+
+const doFilter = (type, show) => {
+    if (show) {
+        storageModule.showCategory(type)
+    } else {
+        storageModule.hideCategory(type)
+    }
+
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+
+    const sortColumn = storageModule.getSort()
+    doSort(sortColumn, true)
+}
+
+module.exports = {
+    doFilter,
+    doInitFilter,
+}
+
+},{"./datamanager.js":1,"./sort.js":7,"./storage.js":8}],4:[function(require,module,exports){
+const { redraw, bindEvents, renderStatic } = require('./main.js')
+const { doInitFilter } = require('./filter.js')
+const { doInitSort } = require('./sort.js')
+const { manager } = require('./datamanager.js')
+const data = JSON.parse(document.getElementById('data-container').dataset.jsonblob)
+
+function init() {
+    manager.setManager(data)
+    doInitFilter()
+    doInitSort()
+    renderStatic()
+    redraw()
+    bindEvents()
+}
+
+init()
+
+},{"./datamanager.js":1,"./filter.js":3,"./main.js":5,"./sort.js":7}],5:[function(require,module,exports){
+const { dom, find, findAll } = require('./dom.js')
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const { doFilter } = require('./filter.js')
+const {
+    getVisible,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    getSortDirection,
+    possibleFilters,
+} = require('./storage.js')
+
+const removeChildren = (node) => {
+    while (node.firstChild) {
+        node.removeChild(node.firstChild)
+    }
+}
+
+const renderStatic = () => {
+    const renderEnvironmentTable = () => {
+        const environment = manager.environment
+        const rows = Object.keys(environment).map((key) => dom.getStaticRow(key, environment[key]))
+        const table = document.getElementById('environment')
+        removeChildren(table)
+        rows.forEach((row) => table.appendChild(row))
+    }
+    renderEnvironmentTable()
+}
+
+const addItemToggleListener = (elem) => {
+    elem.addEventListener('click', ({ target }) => {
+        const id = target.parentElement.dataset.id
+        manager.toggleCollapsedItem(id)
+
+        const collapsedIds = getCollapsedIds()
+        if (collapsedIds.includes(id)) {
+            const updated = collapsedIds.filter((item) => item !== id)
+            setCollapsedIds(updated)
+        } else {
+            collapsedIds.push(id)
+            setCollapsedIds(collapsedIds)
+        }
+        redraw()
+    })
+}
+
+const renderContent = (tests) => {
+    const sortAttr = getSort(manager.initialSort)
+    const sortAsc = JSON.parse(getSortDirection())
+    const rows = tests.map(dom.getResultTBody)
+    const table = document.getElementById('results-table')
+    const tableHeader = document.getElementById('results-table-head')
+
+    const newTable = document.createElement('table')
+    newTable.id = 'results-table'
+
+    // remove all sorting classes and set the relevant
+    findAll('.sortable', tableHeader).forEach((elem) => elem.classList.remove('asc', 'desc'))
+    tableHeader.querySelector(`.sortable[data-column-type="${sortAttr}"]`)?.classList.add(sortAsc ? 'desc' : 'asc')
+    newTable.appendChild(tableHeader)
+
+    if (!rows.length) {
+        const emptyTable = document.getElementById('template_results-table__body--empty').content.cloneNode(true)
+        newTable.appendChild(emptyTable)
+    } else {
+        rows.forEach((row) => {
+            if (!!row) {
+                findAll('.collapsible td:not(.col-links', row).forEach(addItemToggleListener)
+                find('.logexpander', row).addEventListener('click',
+                    (evt) => evt.target.parentNode.classList.toggle('expanded'),
+                )
+                newTable.appendChild(row)
+            }
+        })
+    }
+
+    table.replaceWith(newTable)
+}
+
+const renderDerived = () => {
+    const currentFilter = getVisible()
+    possibleFilters.forEach((result) => {
+        const input = document.querySelector(`input[data-test-result="${result}"]`)
+        input.checked = currentFilter.includes(result)
+    })
+}
+
+const bindEvents = () => {
+    const filterColumn = (evt) => {
+        const { target: element } = evt
+        const { testResult } = element.dataset
+
+        doFilter(testResult, element.checked)
+        const collapsedIds = getCollapsedIds()
+        const updated = manager.renderData.tests.map((test) => {
+            return {
+                ...test,
+                collapsed: collapsedIds.includes(test.id),
+            }
+        })
+        manager.setRender(updated)
+        redraw()
+    }
+
+    const header = document.getElementById('environment-header')
+    header.addEventListener('click', () => {
+        const table = document.getElementById('environment')
+        table.classList.toggle('hidden')
+        header.classList.toggle('collapsed')
+    })
+
+    findAll('input[name="filter_checkbox"]').forEach((elem) => {
+        elem.addEventListener('click', filterColumn)
+    })
+
+    findAll('.sortable').forEach((elem) => {
+        elem.addEventListener('click', (evt) => {
+            const { target: element } = evt
+            const { columnType } = element.dataset
+            doSort(columnType)
+            redraw()
+        })
+    })
+
+    document.getElementById('show_all_details').addEventListener('click', () => {
+        manager.allCollapsed = false
+        setCollapsedIds([])
+        redraw()
+    })
+    document.getElementById('hide_all_details').addEventListener('click', () => {
+        manager.allCollapsed = true
+        const allIds = manager.renderData.tests.map((test) => test.id)
+        setCollapsedIds(allIds)
+        redraw()
+    })
+}
+
+const redraw = () => {
+    const { testSubset } = manager
+
+    renderContent(testSubset)
+    renderDerived()
+}
+
+module.exports = {
+    redraw,
+    bindEvents,
+    renderStatic,
+}
+
+},{"./datamanager.js":1,"./dom.js":2,"./filter.js":3,"./sort.js":7,"./storage.js":8}],6:[function(require,module,exports){
+class MediaViewer {
+    constructor(assets) {
+        this.assets = assets
+        this.index = 0
+    }
+
+    nextActive() {
+        this.index = this.index === this.assets.length - 1 ? 0 : this.index + 1
+        return [this.activeFile, this.index]
+    }
+
+    prevActive() {
+        this.index = this.index === 0 ? this.assets.length - 1 : this.index -1
+        return [this.activeFile, this.index]
+    }
+
+    get currentIndex() {
+        return this.index
+    }
+
+    get activeFile() {
+        return this.assets[this.index]
+    }
+}
+
+
+const setup = (resultBody, assets) => {
+    if (!assets.length) {
+        resultBody.querySelector('.media').classList.add('hidden')
+        return
+    }
+
+    const mediaViewer = new MediaViewer(assets)
+    const container = resultBody.querySelector('.media-container')
+    const leftArrow = resultBody.querySelector('.media-container__nav--left')
+    const rightArrow = resultBody.querySelector('.media-container__nav--right')
+    const mediaName = resultBody.querySelector('.media__name')
+    const counter = resultBody.querySelector('.media__counter')
+    const imageEl = resultBody.querySelector('img')
+    const sourceEl = resultBody.querySelector('source')
+    const videoEl = resultBody.querySelector('video')
+
+    const setImg = (media, index) => {
+        if (media?.format_type === 'image') {
+            imageEl.src = media.path
+
+            imageEl.classList.remove('hidden')
+            videoEl.classList.add('hidden')
+        } else if (media?.format_type === 'video') {
+            sourceEl.src = media.path
+
+            videoEl.classList.remove('hidden')
+            imageEl.classList.add('hidden')
+        }
+
+        mediaName.innerText = media?.name
+        counter.innerText = `${index + 1} / ${assets.length}`
+    }
+    setImg(mediaViewer.activeFile, mediaViewer.currentIndex)
+
+    const moveLeft = () => {
+        const [media, index] = mediaViewer.prevActive()
+        setImg(media, index)
+    }
+    const doRight = () => {
+        const [media, index] = mediaViewer.nextActive()
+        setImg(media, index)
+    }
+    const openImg = () => {
+        window.open(mediaViewer.activeFile.path, '_blank')
+    }
+    if (assets.length === 1) {
+        container.classList.add('media-container--fullscreen')
+    } else {
+        leftArrow.addEventListener('click', moveLeft)
+        rightArrow.addEventListener('click', doRight)
+    }
+    imageEl.addEventListener('click', openImg)
+}
+
+module.exports = {
+    setup,
+}
+
+},{}],7:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const storageModule = require('./storage.js')
+
+const genericSort = (list, key, ascending, customOrder) => {
+    let sorted
+    if (customOrder) {
+        sorted = list.sort((a, b) => {
+            const aValue = a.result.toLowerCase()
+            const bValue = b.result.toLowerCase()
+
+            const aIndex = customOrder.findIndex((item) => item.toLowerCase() === aValue)
+            const bIndex = customOrder.findIndex((item) => item.toLowerCase() === bValue)
+
+            // Compare the indices to determine the sort order
+            return aIndex - bIndex
+        })
+    } else {
+        sorted = list.sort((a, b) => a[key] === b[key] ? 0 : a[key] > b[key] ? 1 : -1)
+    }
+
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const durationSort = (list, ascending) => {
+    const parseDuration = (duration) => {
+        if (duration.includes(':')) {
+            // If it's in the format "HH:mm:ss"
+            const [hours, minutes, seconds] = duration.split(':').map(Number)
+            return (hours * 3600 + minutes * 60 + seconds) * 1000
+        } else {
+            // If it's in the format "nnn ms"
+            return parseInt(duration)
+        }
+    }
+    const sorted = list.sort((a, b) => parseDuration(a['duration']) - parseDuration(b['duration']))
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const doInitSort = () => {
+    const type = storageModule.getSort(manager.initialSort)
+    const ascending = storageModule.getSortDirection()
+    const list = manager.testSubset
+    const initialOrder = ['Error', 'Failed', 'Rerun', 'XFailed', 'XPassed', 'Skipped', 'Passed']
+
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    if (type?.toLowerCase() === 'original') {
+        manager.setRender(list)
+    } else {
+        let sortedList
+        switch (type) {
+        case 'duration':
+            sortedList = durationSort(list, ascending)
+            break
+        case 'result':
+            sortedList = genericSort(list, type, ascending, initialOrder)
+            break
+        default:
+            sortedList = genericSort(list, type, ascending)
+            break
+        }
+        manager.setRender(sortedList)
+    }
+}
+
+const doSort = (type, skipDirection) => {
+    const newSortType = storageModule.getSort(manager.initialSort) !== type
+    const currentAsc = storageModule.getSortDirection()
+    let ascending
+    if (skipDirection) {
+        ascending = currentAsc
+    } else {
+        ascending = newSortType ? false : !currentAsc
+    }
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    const list = manager.testSubset
+    const sortedList = type === 'duration' ? durationSort(list, ascending) : genericSort(list, type, ascending)
+    manager.setRender(sortedList)
+}
+
+module.exports = {
+    doInitSort,
+    doSort,
+}
+
+},{"./datamanager.js":1,"./storage.js":8}],8:[function(require,module,exports){
+const possibleFilters = [
+    'passed',
+    'skipped',
+    'failed',
+    'error',
+    'xfailed',
+    'xpassed',
+    'rerun',
+]
+
+const getVisible = () => {
+    const url = new URL(window.location.href)
+    const settings = new URLSearchParams(url.search).get('visible')
+    const lower = (item) => {
+        const lowerItem = item.toLowerCase()
+        if (possibleFilters.includes(lowerItem)) {
+            return lowerItem
+        }
+        return null
+    }
+    return settings === null ?
+        possibleFilters :
+        [...new Set(settings?.split(',').map(lower).filter((item) => item))]
+}
+
+const hideCategory = (categoryToHide) => {
+    const url = new URL(window.location.href)
+    const visibleParams = new URLSearchParams(url.search).get('visible')
+    const currentVisible = visibleParams ? visibleParams.split(',') : [...possibleFilters]
+    const settings = [...new Set(currentVisible)].filter((f) => f !== categoryToHide).join(',')
+
+    url.searchParams.set('visible', settings)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const showCategory = (categoryToShow) => {
+    if (typeof window === 'undefined') {
+        return
+    }
+    const url = new URL(window.location.href)
+    const currentVisible = new URLSearchParams(url.search).get('visible')?.split(',').filter(Boolean) ||
+        [...possibleFilters]
+    const settings = [...new Set([categoryToShow, ...currentVisible])]
+    const noFilter = possibleFilters.length === settings.length || !settings.length
+
+    noFilter ? url.searchParams.delete('visible') : url.searchParams.set('visible', settings.join(','))
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getSort = (initialSort) => {
+    const url = new URL(window.location.href)
+    let sort = new URLSearchParams(url.search).get('sort')
+    if (!sort) {
+        sort = initialSort || 'result'
+    }
+    return sort
+}
+
+const setSort = (type) => {
+    const url = new URL(window.location.href)
+    url.searchParams.set('sort', type)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getCollapsedCategory = (renderCollapsed) => {
+    let categories
+    if (typeof window !== 'undefined') {
+        const url = new URL(window.location.href)
+        const collapsedItems = new URLSearchParams(url.search).get('collapsed')
+        switch (true) {
+        case !renderCollapsed && collapsedItems === null:
+            categories = ['passed']
+            break
+        case collapsedItems?.length === 0 || /^["']{2}$/.test(collapsedItems):
+            categories = []
+            break
+        case /^all$/.test(collapsedItems) || collapsedItems === null && /^all$/.test(renderCollapsed):
+            categories = [...possibleFilters]
+            break
+        default:
+            categories = collapsedItems?.split(',').map((item) => item.toLowerCase()) || renderCollapsed
+            break
+        }
+    } else {
+        categories = []
+    }
+    return categories
+}
+
+const getSortDirection = () => JSON.parse(sessionStorage.getItem('sortAsc')) || false
+const setSortDirection = (ascending) => sessionStorage.setItem('sortAsc', ascending)
+
+const getCollapsedIds = () => JSON.parse(sessionStorage.getItem('collapsedIds')) || []
+const setCollapsedIds = (list) => sessionStorage.setItem('collapsedIds', JSON.stringify(list))
+
+module.exports = {
+    getVisible,
+    hideCategory,
+    showCategory,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    setSort,
+    getSortDirection,
+    setSortDirection,
+    getCollapsedCategory,
+    possibleFilters,
+}
+
+},{}]},{},[4]);
+    </script>
+  </footer>
+</html>

@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Our Products{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <h2 class="text-center">Our Products</h2>
+    <div class="row row-cols-1 row-cols-md-2 g-4 mt-4">
+        <!-- Product 1 -->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="{% static 'uploads/image1.jpg' %}" class="card-img-top img-fluid" alt="Product 1">
+                <div class="card-body">
+                    <h5 class="card-title">AF-GSM400 Intelligent IoT 2GY Transmission Protocol DTU Gateway</h5>
+                    <p class="card-text"><strong>Status:</strong> Available</p>
+                    <p class="card-text"><strong>Price:</strong> $100</p>
+                    <a href="{% url 'cart_add' product_name='AF-GSM400' %}" class="btn btn-primary">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+        <!-- Product 2 -->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="{% static 'uploads/image2.jpg' %}" class="card-img-top img-fluid" alt="Product 2">
+                <div class="card-body">
+                    <h5 class="card-title">Exceptional Filtering Efficiency for 868MHz RFID and EU IoT Devices</h5>
+                    <p class="card-text"><strong>Status:</strong> Available</p>
+                    <p class="card-text"><strong>Price:</strong> $200</p>
+                    <a href="{% url 'cart_add' product_name='Filtering Efficiency' %}" class="btn btn-primary">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="{% static 'uploads/image3.jpg' %}" class="card-img-top img-fluid" alt="Product 3">
+                <div class="card-body">
+                    <h5 class="card-title">Next Gen Power Adapter</h5>
+                    <p class="card-text"><strong>Status:</strong> Available</p>
+                    <p class="card-text"><strong>Price:</strong> $400</p>
+                    <a href="{% url 'cart_add' product_name='Next Gen Adapter' %}" class="btn btn-primary">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="col">
+            <div class="card shadow-sm">
+                <img src="{% static 'uploads/image4.jpg' %}" class="card-img-top img-fluid" alt="Product 4">
+                <div class="card-body">
+                    <h5 class="card-title">Raspberry Pi</h5>
+                    <p class="card-text"><strong>Status:</strong> Available</p>
+                    <p class="card-text"><strong>Price:</strong> $500</p>
+                    <a href="{% url 'cart_add' product_name='Raspberry Pi' %}" class="btn btn-primary">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
